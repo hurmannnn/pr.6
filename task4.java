@@ -5,7 +5,7 @@ public class task4 {
         for (int i = 0; i <= 90; i++) { //проходить усі значення від 0 до 90
             double sinValue = Math.sin(Math.toRadians(i)); //перетворення градусів у радіани і обчислення синусу
 
-            System.out.printf("sin(%d) = %.4f   ", i, sinValue); //виводиться синус з 4ма знаками
+            System.out.printf("sin(%d) = %.4f   ", i, sinValue); //виводиться синус з 4ма знаками після коми
             count++;
 
             if (count == 5) {
@@ -14,4 +14,5 @@ public class task4 {
             }
         }
     }
+
 }
